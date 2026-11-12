@@ -26,3 +26,6 @@ package-lock.json
 
 # Vercel output
 .vercel
+
+# logs locales
+*.log
