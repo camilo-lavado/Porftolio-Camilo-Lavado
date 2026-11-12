@@ -2,4 +2,4 @@ User-agent: *
 Disallow: /api/
 Disallow: /cv/
 
-Sitemap: https://camilo-lavado.dev/sitemap.xml
+Sitemap: https://caladev.page/sitemap.xml
