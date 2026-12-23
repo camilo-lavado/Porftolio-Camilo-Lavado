@@ -2,7 +2,7 @@
 
 Bienvenido a mi portafolio personal, desarrollado con **Astro**, **React** y **Tailwind CSS**. Este sitio presenta mis proyectos, habilidades técnicas y experiencia como desarrollador.
 
-🔗 **Versión en línea**: [https://porftolio-camilo-lavado.onrender.com](https://porftolio-camilo-lavado.onrender.com)
+🔗 **Versión en línea**: [https://caladev.page](https://caladev.page)
 
 ---
 
@@ -52,6 +52,9 @@ npm install
 
 ```env
 RESEND_API_KEY=tu_clave_resend_aquí
+# Opcional: remitente de un dominio verificado en Resend.
+# Sin esto se usa onboarding@resend.dev, que solo entrega al correo dueño de la cuenta de Resend.
+CONTACT_FROM_EMAIL=contacto@tu-dominio.com
 ```
 
 1. Ejecuta el servidor local:
@@ -66,7 +69,7 @@ npm run dev
 
 ## 📦 Despliegue en producción
 
-Este proyecto está desplegado en **Render.com**. Usa el adaptador `@astrojs/node` en modo `standalone`.
+Este proyecto está desplegado en **Vercel** con el adaptador `@astrojs/vercel`. Cada push a `main` publica en producción.
 
 ```bash
 npm run build

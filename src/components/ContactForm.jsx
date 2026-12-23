@@ -3,7 +3,7 @@ import { useForm } from 'react-hook-form';
 import { z } from 'zod';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { motion, AnimatePresence } from 'framer-motion';
-import toast from 'react-hot-toast';
+import toast, { Toaster } from 'react-hot-toast';
 
 const contactSchema = z.object({
   name: z.string().min(2, 'El nombre debe tener al menos 2 caracteres'),
@@ -43,6 +43,7 @@ export default function ContactForm() {
 
   return (
     <section id="contact" className="py-24 px-4 max-w-4xl mx-auto text-white">
+      <Toaster position="bottom-center" />
       <h2 className="text-4xl md:text-5xl font-outfit font-extrabold text-center mb-12 tracking-tight relative">
         Contáctame <span className="text-gradient">Hoy</span>
       </h2>
