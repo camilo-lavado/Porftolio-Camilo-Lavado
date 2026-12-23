@@ -1,13 +1,13 @@
 [
   {
     "title": "Almacenes Digitales",
-    "description": "Sistema web para el control de inventario y ventas, con login seguro, administración de usuarios y reportes personalizados. Trabajé en la implementación de nuevos modulos como el de fiados y ventas.",
+    "description": "SaaS de inventario, punto de venta y boleta electrónica para pequeños comercios. Construí el módulo de turnos de caja y mejoré la velocidad del buscador y el checkout.",
     "tags": [
-      "Java",
-      "MySQL",
+      "Java 17",
       "Spring Boot",
-      "JWT",
-      "PrimeFaces"
+      "MySQL",
+      "React",
+      "TypeScript"
     ],
     "image": "/projects/Adigitales.webp",
     "url": "https://www.almacenesdigitales.cl"
