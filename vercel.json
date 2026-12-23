@@ -2,12 +2,6 @@
   "redirects": [
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "www.caladev.page" }],
-      "destination": "https://caladev.page/:path*",
-      "permanent": true
-    },
-    {
-      "source": "/:path*",
       "has": [{ "type": "host", "value": "portfolio-camilo-lavado.vercel.app" }],
       "destination": "https://caladev.page/:path*",
       "permanent": true
